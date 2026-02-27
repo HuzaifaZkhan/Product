@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tech Store</title>
+    <link rel="stylesheet" href="styleproduct.css">
+</head>
+<body>
+    <header>
+            <img src="#" alt="Tech Store Logo">
+        
+            <p>Best Electronics for You</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Order</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section class="products">
+
+
+        <div class="productcard">
+            <div class="product-image">Image</div>
+            <h3>Laptop</h3>
+            <div class="price">$900</div>
+            <button class="button">Buy Now</button>
+        </div>  
+        
+        <div class="productcard">
+            <div class="product-image">Image</div>
+            <h3>Smartphone</h3>
+            <div class="price">$600</div>
+            <button class="button">Buy Now</button>
+        </div>
+
+        <div class="productcard">
+            <div class="product-image">Image</div>
+            <h3>Tablet</h3>
+            <div class="price">$400</div>
+            <button class="button">Buy Now</button>
+        </div>
+
+        <div class="productcard">
+            <div class="product-image">Image</div>
+            <h3>Smart Watch</h3>
+            <div class="price">$200</div>
+            <button class="button">Buy Now</button>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Order Form</h2>
+
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <label for="address">Address:</label>
+            <textarea name="address" placeholder="Your Address" required></textarea>
+
+            <label for="product">Product:</label>
+            <select name="product" required>
+                <option value="">Select a product</option>
+                <option value="laptop">Laptop</option>
+                <option value="smartphone">Smartphone</option>
+                <option value="tablet">Tablet</option>
+                <option value="smartwatch">Smart Watch</option>
+            </select>
+
+            <label>Payment Method:</label>
+            <input type="radio" name="payment" value="credit" required> Credit Card
+            <input type="radio" name="payment" value="paypal"> PayPal
+
+            <button class="submit-btn" type="submit">Submit Order</button>
+        </form>
+
+    </section>
+
+    <section>
+        <div class="orders">
+            <h2>Recent orders</h2>
+            <table>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>001</td>
+                    <td>Ali</td>
+                    <td>Laptop</td>
+                    <td>$900</td>
+                    <td>Shipped</td>
+                </tr>
+
+                <tr>
+                    <td>002</td>
+                    <td>Ahmed</td>
+                    <td>Smartphone</td>
+                    <td>$600</td>
+                    <td>Processing</td>
+                </tr>
+
+                <tr>
+                    <td>003</td>
+                    <td>Emily Davis</td>
+                    <td>Tablet</td>
+                    <td>$400</td>
+                    <td>Delivered</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SmartTech Store. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
